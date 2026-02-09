@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 05:54:42</sys_created_on>
+        <sys_id>1a09e64b93f2b6504bb4f5befaba1086</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_1807954_srm_mern.admin</sys_name>
+        <sys_package display_value="SRM-MERN" source="x_1807954_srm_mern">7ce5ea8393f2b6504bb4f5befaba1020</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SRM-MERN">7ce5ea8393f2b6504bb4f5befaba1020</sys_scope>
+        <sys_security_acl display_value="">e2d8624b93f2b6504bb4f5befaba1084</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_1a09e64b93f2b6504bb4f5befaba1086</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 05:54:42</sys_updated_on>
+        <sys_user_role display_value="x_1807954_srm_mern.admin" name="x_1807954_srm_mern.admin">09e5ea8393f2b6504bb4f5befaba1031</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="SRM-MERN">7ce5ea8393f2b6504bb4f5befaba1020</application>
+        <file_path/>
+        <instance_id>e9d1626093202218611eddd548373cf7</instance_id>
+        <instance_name>dev309111</instance_name>
+        <name>sys_security_acl_role_1a09e64b93f2b6504bb4f5befaba1086</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-06 05:54:42</sys_created_on><sys_id>1a09e64b93f2b6504bb4f5befaba1086</sys_id><sys_mod_count>0</sys_mod_count><sys_name>.x_1807954_srm_mern.admin</sys_name><sys_package display_value="SRM-MERN" source="x_1807954_srm_mern">7ce5ea8393f2b6504bb4f5befaba1020</sys_package><sys_policy/><sys_scope display_value="SRM-MERN">7ce5ea8393f2b6504bb4f5befaba1020</sys_scope><sys_security_acl display_value="">e2d8624b93f2b6504bb4f5befaba1084</sys_security_acl><sys_update_name>sys_security_acl_role_1a09e64b93f2b6504bb4f5befaba1086</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-06 05:54:42</sys_updated_on><sys_user_role display_value="x_1807954_srm_mern.admin" name="x_1807954_srm_mern.admin">09e5ea8393f2b6504bb4f5befaba1031</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>954653640</payload_hash>
+        <record_name>.x_1807954_srm_mern.admin</record_name>
+        <reverted_from/>
+        <source>c1e5ea8393f2b6504bb4f5befaba1029</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 05:54:42</sys_created_on>
+        <sys_id>0329ea4b93f2b6504bb4f5befaba1060</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c318457200000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 05:54:42</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>cf29ea4b43f2b65087022a63e6fd905e</update_guid>
+        <update_guid_history>cf29ea4b43f2b65087022a63e6fd905e:954653640</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value=".x_1807954_srm_mern.admin">7d50970b933ab6504bb4f5befaba1030</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 08:45:50</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>24bff7d5fd1c4afc8098040b36f31d61</sys_id>
+        <sys_metadata>1a09e64b93f2b6504bb4f5befaba1086</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_1807954_srm_mern.admin</sys_name>
+        <sys_package display_value="SRM-MERN" source="x_1807954_srm_mern">7ce5ea8393f2b6504bb4f5befaba1020</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="SRM-MERN">7ce5ea8393f2b6504bb4f5befaba1020</sys_scope>
+        <sys_scope_delete display_value="">25fc1e2a99154fc58cd1f2b4159d50f1</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_1a09e64b93f2b6504bb4f5befaba1086</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_1a09e64b93f2b6504bb4f5befaba1086">0329ea4b93f2b6504bb4f5befaba1060</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 08:45:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

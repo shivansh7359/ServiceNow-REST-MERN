@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ee466ac393f2b6504bb4f5befaba1083" label="External User " max_length="40" name="x_1807954_srm_mern_external_user" type="collection">
+        <element label="Phone Number" max_length="255" name="x_num" type="phone_number_e164"/>
+        <element attributes="edge_encryption_enabled=true" label="First Name" max_length="40" name="x_first_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Last Name" max_length="40" name="x_last_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Email" max_length="40" name="x_email" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+    </element>
+</database>

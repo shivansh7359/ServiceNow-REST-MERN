@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl>3baf03c7933ab6504bb4f5befaba1075</enforce_acl>
+        <http_method>POST</http_method>
+        <name>Create External User</name>
+        <operation_script><![CDATA[(function process( /*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+
+    // implement resource here
+    var data = request.body.data;
+
+    if (!data) {
+        response.setStatus(400);
+        response.setBody({
+            status: "failure",
+            message: "No data found!!",
+        });
+    }
+
+    var gr = new GlideRecord('x_1807954_srm_mern_external_user');
+    gr.initialize();
+    gr.x_first_name = data.fname;
+    gr.x_last_name = data.lname;
+    gr.x_email = data.email;
+    gr.x_num = data.num;
+
+    var sysID = gr.insert();
+
+    response.setStatus(201);
+    response.setBody({
+        status: "success",
+        message: "User created!!",
+        sysID: sysID
+    });
+
+
+
+})(request, response);]]></operation_script>
+        <operation_uri>/api/x_1807954_srm_mern/external_user_api/create-user</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/create-user</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 06:01:15</sys_created_on>
+        <sys_id>ee59a28b93f2b6504bb4f5befaba10ed</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Create External User</sys_name>
+        <sys_package display_value="SRM-MERN" source="x_1807954_srm_mern">7ce5ea8393f2b6504bb4f5befaba1020</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SRM-MERN">7ce5ea8393f2b6504bb4f5befaba1020</sys_scope>
+        <sys_update_name>sys_ws_operation_ee59a28b93f2b6504bb4f5befaba10ed</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 09:22:00</sys_updated_on>
+        <web_service_definition display_value="External User API">23986a0b93f2b6504bb4f5befaba102f</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>

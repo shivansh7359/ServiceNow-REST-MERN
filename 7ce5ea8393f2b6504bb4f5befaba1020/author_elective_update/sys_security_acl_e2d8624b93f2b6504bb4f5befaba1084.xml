@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Existing</local_or_existing>
+        <name>External_User_ACL</name>
+        <operation display_value="execute">execute</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 05:54:42</sys_created_on>
+        <sys_id>e2d8624b93f2b6504bb4f5befaba1084</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>External_User_ACL</sys_name>
+        <sys_package display_value="SRM-MERN" source="x_1807954_srm_mern">7ce5ea8393f2b6504bb4f5befaba1020</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SRM-MERN">7ce5ea8393f2b6504bb4f5befaba1020</sys_scope>
+        <sys_update_name>sys_security_acl_e2d8624b93f2b6504bb4f5befaba1084</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 05:54:42</sys_updated_on>
+        <type display_value="REST_Endpoint">REST_Endpoint</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="SRM-MERN">7ce5ea8393f2b6504bb4f5befaba1020</application>
+        <file_path/>
+        <instance_id>e9d1626093202218611eddd548373cf7</instance_id>
+        <instance_name>dev309111</instance_name>
+        <name>sys_security_acl_e2d8624b93f2b6504bb4f5befaba1084</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Existing</local_or_existing><name>External_User_ACL</name><operation display_value="execute">execute</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-06 05:54:42</sys_created_on><sys_id>e2d8624b93f2b6504bb4f5befaba1084</sys_id><sys_mod_count>0</sys_mod_count><sys_name>External_User_ACL</sys_name><sys_package display_value="SRM-MERN" source="x_1807954_srm_mern">7ce5ea8393f2b6504bb4f5befaba1020</sys_package><sys_policy/><sys_scope display_value="SRM-MERN">7ce5ea8393f2b6504bb4f5befaba1020</sys_scope><sys_update_name>sys_security_acl_e2d8624b93f2b6504bb4f5befaba1084</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-06 05:54:42</sys_updated_on><type display_value="REST_Endpoint">REST_Endpoint</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>858677900</payload_hash>
+        <record_name>External_User_ACL</record_name>
+        <reverted_from/>
+        <source>c1e5ea8393f2b6504bb4f5befaba1029</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 05:54:42</sys_created_on>
+        <sys_id>4f29ea4b93f2b6504bb4f5befaba1065</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c3184574b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 05:54:42</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>0f29ea4b57f2b650eaf2305b51a2b464</update_guid>
+        <update_guid_history>0f29ea4b57f2b650eaf2305b51a2b464:858677900</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-06 08:45:50</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>631de1d84fca47c99dc034d220c710d9</sys_id>
+        <sys_metadata>e2d8624b93f2b6504bb4f5befaba1084</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>External_User_ACL</sys_name>
+        <sys_package display_value="SRM-MERN" source="x_1807954_srm_mern">7ce5ea8393f2b6504bb4f5befaba1020</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="SRM-MERN">7ce5ea8393f2b6504bb4f5befaba1020</sys_scope>
+        <sys_scope_delete display_value="">25fc1e2a99154fc58cd1f2b4159d50f1</sys_scope_delete>
+        <sys_update_name>sys_security_acl_e2d8624b93f2b6504bb4f5befaba1084</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_e2d8624b93f2b6504bb4f5befaba1084">4f29ea4b93f2b6504bb4f5befaba1065</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-06 08:45:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
